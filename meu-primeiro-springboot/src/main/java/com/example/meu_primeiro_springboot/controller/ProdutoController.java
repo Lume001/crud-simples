@@ -30,7 +30,8 @@ public class ProdutoController {
 
     @PostMapping
     public Produto criarProduto(@RequestBody Produto produto){
-        return produtoService.salvarProduto(produto);
+
+         return produtoService.salvarProduto(produto);
     }
 
     @DeleteMapping("{id}")
